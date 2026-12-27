@@ -13,7 +13,7 @@ A skill for Claude Code. Five critics go over your app, website or game, one aft
 Clone it into your personal skills folder:
 
 ```
-git clone https://github.com/1cxsh/devtester.git ~/.claude/skills/devtester
+git clone https://github.com/1cxsh/devtester-claude-skill.git ~/.claude/skills/devtester
 ```
 
 Then type `/devtester` in a project.
